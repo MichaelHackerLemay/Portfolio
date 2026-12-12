@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Home</title>
+    <!-- W3 Schools Bootstrap 4 Tutorial | https://www.w3schools.com/bootstrap4/bootstrap_get_started.asp -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body style="min-width: 400px;">
+    <div class="container-fluid p-3">
+        <a href="#home"><img src="../imgs/general/logo.png" alt="logo" class="float-left mr-3" style="width: 57px; height: 57px;"></a>
+        <!-- NAV -->
+        <ul class="nav nav-tabs mt-3">
+            <li class="nav-item mr-3">
+                <a class="nav-link active" data-toggle="tab" href="#home">Home</a>
+            </li>
+            <li class="nav-item mr-3">
+                <a class="nav-link" data-toggle="tab" href="#resume">Resume</a>
+            </li>
+            <li class="nav-item dropdown mr-3">
+                <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">Work</a>
+                <div class="dropdown-menu">
+                    <a class="dropdown-item" data-toggle="tab" href="#programming-work">Programming Work</a>
+                    <a class="dropdown-item" data-toggle="tab" href="#project-work">Project Work</a>
+                </div>
+            </li>
+            <li class="nav-item mr-3">
+                <a class="nav-link" data-toggle="tab" href="#accolades">Accolades</a>
+            </li>
+            <li class="nav-item mr-3">
+                <a class="nav-link" data-toggle="tab" href="#volunteer-exp">Volunteer Experience</a>
+            </li>
+            <li class="nav-item mr-3">
+                <a class="nav-link" data-toggle="tab" href="#about-me">About Me</a>
+            </li>
+        </ul>
+        <!-- END NAV -->
+
+        <div class="tab-content">
+            <div class="tab-pane container active" id="home">
+                <div class="card mt-3">
+                    <div class="card-body">
+                        <h2 style="font-style: oblique; text-align: center;">Personal Mission Statement</h2>
+                        <p class="mt-5" style="font-style: italic; font-size: x-large; text-align: center;">"Using curiosity, innovation, and passion with technology to make the world a better place."</p>
+                    </div>
+                </div>
+
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">What people say about me</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="accolades-carousel" class="carousel slide" data-ride="carousel">
+                            <ul class="carousel-indicators">
+                                <li data-target="#accolades-carousel" data-slide-to="0" class="active"></li>
+                                <li data-target="#accolades-carousel" data-slide-to="1"></li>
+                                <li data-target="#accolades-carousel" data-slide-to="2"></li>
+                            </ul>
+
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">"He is one of the hardest workers I know, and a brilliant programmer who always brings his A game."</p>
+                                    <p class="float-right">- Murphy Creamer, SAD Project Teammate</p>
+                                </div>
+                                <div class="carousel-item">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">Michael is a very strong student who excels at integrating classroom theory and real-world application. He has a skill in solving practical problems effectively and efficiently. Any organization would see an immediate benefit from Michael as he not only understands concepts, but he knows how to execute them. He is an outstanding young professional.”</p>
+                                    <p class="float-right">Dan Kazakoff, Former Chair of Dylan School of Business - University of Lethbridge, Instructor - Lethbridge Polytechnic</p>
+                                </div>
+                                <div class="carousel-item">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">"Michael is excellent at mediating discussions; he takes the time to understand both sides of an issue to provide meaningful solutions."</p>
+                                    <p class="float-right">- Erik Van Hazendonk, SAD Project Lead</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane container" id="resume">
+                <embed src="../docs/Resume.pdf" type="application/pdf" width="100%" height="700px">
+                <p class="mt-2">
+                    <a href="../docs/Resume.pdf" target="_blank">Open or download PDF in a new tab</a>
+                </p>
+            </div>
+
+            <div class="tab-pane container" id="programming-work">
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">Programming Work</h3>
+                    </div>
+                    <div class="card-header">
+                        <h4 style="text-align: center;">Airflow Simulator</h4>
+                    </div>
+                    <div class="card-body">
+                        <img src="../imgs/prog/prog_work.png" width="100%" height="600px">
+                    </div>
+                    <div class="card-body">
+                        <img src="../imgs/prog/prog_work_2.png" width="100%" height="600px">
+                    </div>
+                    <div class="card-footer">
+                        <p>This is a project that I made in the Unity game engine. It is designed to simulate air particles flowing around a solid object like an airplane. In a sense, it is a simulated wind tunnel. It is the first project I ever worked on where I wrote a special type of computer graphics shader called a "Compute Shader". A compute shader is a shader that is able to perform more complex operations such as logic natively on the GPU (Graphics Processing Unit).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane container" id="project-work">
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">Project Work</h3>
+                    </div>
+                    <div class="card-header">
+                        <h4 style="text-align: center;">SAD - Entity Relationship Diagram (ERD)</h4>
+                    </div>
+                    <div class="card-body">
+                        <img src="../imgs/proj/Logical_ERD_Revised-Page-5.jpg" width="100%" height="600px">
+                    </div>
+                    <div class="card-footer">
+                        <p>If you ever find yourself wondering how to keep your kids from dying from boredom. Give them a task like this. This took our 6 person team about 50 man hours to complete. Working through many iterations, solving complex problems - It was really fun! I learned a lot from creating this. Mainly how to not lose your mind!</p>
+                    </div>
+                    <div class="card-body">
+                        <img src="../imgs/proj/BetterConseptERD-Page-5.jpg" width="100%" height="600px">
+                    </div>
+                    <div class="card-footer">
+                        <p>Every Logical ERD (See above) needs a Conceptual ERD. This is that conceptual one. It removes all the database fields so you can just focus on the entities and their relationships. A lot easier if you ask me!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane container" id="accolades">
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">Accolades</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="accolades-carousel" class="carousel slide" data-ride="carousel">
+                            <ul class="carousel-indicators">
+                                <li data-target="#accolades-carousel" data-slide-to="0" class="active"></li>
+                                <li data-target="#accolades-carousel" data-slide-to="1"></li>
+                                <li data-target="#accolades-carousel" data-slide-to="2"></li>
+                            </ul>
+
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">"He is one of the hardest workers I know, and a brilliant programmer who always brings his A game."</p>
+                                    <p class="float-right">- Murphy Creamer, SAD Project Teammate</p>
+                                </div>
+                                <div class="carousel-item">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">Michael is a very strong student who excels at integrating classroom theory and real-world application. He has a skill in solving practical problems effectively and efficiently. Any organization would see an immediate benefit from Michael as he not only understands concepts, but he knows how to execute them. He is an outstanding young professional.”</p>
+                                    <p class="float-right">Dan Kazakoff, Former Chair of Dylan School of Business - University of Lethbridge, Instructor - Lethbridge Polytechnic</p>
+                                </div>
+                                <div class="carousel-item">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">"Michael is excellent at mediating discussions; he takes the time to understand both sides of an issue to provide meaningful solutions."</p>
+                                    <p class="float-right">- Erik Van Hazendonk, SAD Project Lead</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane container" id="volunteer-exp">
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">Volunteer Experience</h3>
+                    </div>
+                    <div class="card-body">
+                        <ul>
+                            <li>Winston Churchill High School Class of '75 Reunion - IT & Media Support</li>
+                            <li>Winston Churchill High School Robotics Team - Programmer</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane container" id="about-me">
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">About Me</h3>
+                    </div>
+                    <div class="card-body">
+                        <h3 style="text-align: center;">Hello!</h3>
+                        <p style="text-align: center; font-size: larger;">My name is Michael Hacker-Lemay! I am a student at Lethbridge Polytechnic studying Computer Information Technology!</p>
+                        <p style="text-align: center; font-size: larger;">I've always been facinated with computers. Starting from, "What are they?" to "How do I make it do X?" It's been a long journey that ultimately brought me to Lethbridge Polytechnic!</p>
+                        <p style="text-align: center; font-size: larger;">If you have any questions, comments, or feedback, I would love for you to reach-out to me using my email below!</p>
+                    </div>
+                    <div class="card-footer">
+                        <a style="display: flex; justify-content: center; align-items: center;" href="mailto:michael.hacker-lemay@lethpolytech.ca"><img src="../imgs/general/leth-polytechnic-logo.svg" alt="Lethbridge Polytechnic Logo - Linked to my Email" width="150px" height="70px"></a>
+                        <a style="display: flex; justify-content: center; align-items: center;" href="mailto:michael.hacker-lemay@lethpolytech.ca">michael.hacker-lemay@lethpolytech.ca</a>
+                    </div>
+                </div>
+                <div class="card mt-5">
+                    <div class="card-header">
+                        <h3 style="text-align: center;">Accolades</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="accolades-carousel" class="carousel slide" data-ride="carousel">
+                            <ul class="carousel-indicators">
+                                <li data-target="#accolades-carousel" data-slide-to="0" class="active"></li>
+                                <li data-target="#accolades-carousel" data-slide-to="1"></li>
+                                <li data-target="#accolades-carousel" data-slide-to="2"></li>
+                            </ul>
+
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">"He is one of the hardest workers I know, and a brilliant programmer who always brings his A game."</p>
+                                    <p class="float-right">- Murphy Creamer, SAD Project Teammate</p>
+                                </div>
+                                <div class="carousel-item">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">Michael is a very strong student who excels at integrating classroom theory and real-world application. He has a skill in solving practical problems effectively and efficiently. Any organization would see an immediate benefit from Michael as he not only understands concepts, but he knows how to execute them. He is an outstanding young professional.”</p>
+                                    <p class="float-right">Dan Kazakoff, Former Chair of Dylan School of Business - University of Lethbridge, Instructor - Lethbridge Polytechnic</p>
+                                </div>
+                                <div class="carousel-item">
+                                    <p style="text-align: center; font-size: large; font-style: italic;">"Michael is excellent at mediating discussions; he takes the time to understand both sides of an issue to provide meaningful solutions."</p>
+                                    <p class="float-right">- Erik Van Hazendonk, SAD Project Lead</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
